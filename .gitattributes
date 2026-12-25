@@ -1,0 +1,2 @@
+# Docker bind-mounts this resolver configuration into Linux.
+proxy/resolv.conf text eol=lf
